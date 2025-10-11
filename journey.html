@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Start Your Journey - GlobalTrekker</title>
+
+</head>
+<body>
+  <header>
+    <h1>Start Your Journey with GlobalTrekker</h1>
+  </header>
+
+  <div class="content">
+    <h2>Explore the Beauty of Tourism</h2>
+    <p>Traveling is more than just sightseeing—it’s about immersing yourself in new cultures, traditions, and landscapes. 
+    Whether you’re hiking the Himalayas, exploring Lisbon’s charming streets, or discovering the golden deserts of Abu Dhabi, 
+    every journey tells a story.</p>
+
+    <h2>Savor the Flavors of the World</h2>
+    <p>No adventure is complete without food! From sizzling street foods cooked on open flames to gourmet dining experiences 
+    in world-class cities, every dish offers a glimpse into the heart of a culture. Taste the spices, savor the flavors, 
+    and let your palate take you on a journey as memorable as the destinations themselves.</p>
+
+    <!-- Enquiry Form -->
+    <div class="enquiry">
+      <h2>Select what you are looking for?</h2>
+      <form>
+        <div class="checkboxes">
+          <label><input type="checkbox"> Travel Agents</label>
+          <label><input type="checkbox"> Air Ticketing Agents</label>
+          <label><input type="checkbox"> Online Passport Agents</label>
+          <label><input type="checkbox"> Tour Operators</label>
+          <label><input type="checkbox"> Tour Packages</label>
+        </div>
+
+        <input type="text" placeholder="Name*" required>
+        <input type="tel" placeholder="Mobile Number*" required>
+        <input type="email" placeholder="Email ID" required>
+
+        <p class="note">* Indicates mandatory fields</p>
+
+        <button type="submit">SEND ENQUIRY</button>
+      </form>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="newsletter">
+      <h3>Join Our Travel Community</h3>
+      <p>Subscribe to our newsletter for travel tips, food guides, and exclusive offers!</p>
+      <form>
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+
+    <!-- Back to Homepage -->
+    <a href="index.html" class="back-home">⬅ Back to Homepage</a>
+  </div>
+
+  <footer>
+    <p>© 2025 GlobalTrekker. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+<style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+      font-size: 20px;
+    }
+
+    header {
+      background: #ff7043;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 40px;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .content h2 {
+      color: #ff7043;
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    .content p {
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .newsletter {
+      margin-top: 30px;
+      text-align: center;
+      padding: 20px;
+      background: #ffe0d3;
+      border-radius: 8px;
+      font-size: 20px;
+    }
+
+    .newsletter input {
+      padding: 10px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .newsletter button {
+      padding: 10px 20px;
+      background: #ff7043;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      margin-left: 10px;
+      cursor: pointer;
+    }
+
+    .newsletter button:hover {
+      background: #ff5722;
+    }
+
+    .back-home {
+      display: block;
+      margin: 30px auto;
+      padding: 12px 25px;
+      background: #ff5722;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      text-align: center;
+      text-decoration: none;
+      width: 200px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .back-home:hover {
+      background: #555;
+    }
+
+    .enquiry {
+      margin-top: 40px;
+      padding: 20px;
+      background: #f1f1f1;
+      border-radius: 8px;
+    }
+
+    .enquiry h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .enquiry form {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: px;
+    }
+
+    .checkboxes {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .checkboxes label {
+      flex: 1 1 45%;
+      margin: 8px 0;
+      font-weight: 500;
+    }
+
+    .enquiry input[type="text"],
+    .enquiry input[type="email"],
+    .enquiry input[type="tel"] {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .enquiry button {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .enquiry button:hover {
+      background: #0056b3;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #555;
+      margin-top: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: #fff;
+      margin-top: 40px;
+    }
+  </style>
